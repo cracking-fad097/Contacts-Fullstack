@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Register",
+        "href": "/Register"
+    },
+    {
+        "id": 2,
+        "name": "Login",
+        "href": "/Login"
+    }
+]
